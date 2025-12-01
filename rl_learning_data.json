@@ -1,0 +1,84 @@
+{
+  "q_table": {
+    "process_scheduling_1_0.9": {
+      "schedule": 1.4000000000000001,
+      "analyze": 0.0,
+      "optimize": 0.0
+    },
+    "memory_allocation_1_0.95": {
+      "allocate": 1.75,
+      "analyze": 0.0,
+      "optimize": 3.6384250000000002
+    },
+    "deadlock_detection_1_0.85": {
+      "detect_deadlock": 1.35,
+      "analyze": 0.0
+    }
+  },
+  "learning_history": [
+    {
+      "state": "process_scheduling_1_0.9",
+      "action": "schedule",
+      "q_values": {
+        "schedule": 0.0,
+        "analyze": 0.0,
+        "optimize": 0.0
+      },
+      "explanation": "\ud83c\udfaf Exploitation: Selected 'schedule' with Q-value=0.000"
+    },
+    {
+      "state": "memory_allocation_1_0.95",
+      "action": "allocate",
+      "q_values": {
+        "allocate": 0.0,
+        "analyze": 0.0,
+        "optimize": 0.0
+      },
+      "explanation": "\ud83c\udfaf Exploitation: Selected 'allocate' with Q-value=0.000"
+    },
+    {
+      "state": "memory_allocation_1_0.95",
+      "action": "optimize",
+      "q_values": {
+        "allocate": 1.75,
+        "analyze": 0.0,
+        "optimize": 0.0
+      },
+      "explanation": "\ud83c\udfb2 Exploration: Randomly selected 'optimize' (\u03b5=0.2)"
+    },
+    {
+      "state": "deadlock_detection_1_0.85",
+      "action": "detect_deadlock",
+      "q_values": {
+        "detect_deadlock": 0.0,
+        "analyze": 0.0
+      },
+      "explanation": "\ud83c\udfaf Exploitation: Selected 'detect_deadlock' with Q-value=0.000"
+    },
+    {
+      "state": "memory_allocation_1_0.95",
+      "action": "optimize",
+      "q_values": {
+        "allocate": 1.75,
+        "analyze": 0.0,
+        "optimize": 1.9075
+      },
+      "explanation": "\ud83c\udfaf Exploitation: Selected 'optimize' with Q-value=1.907"
+    }
+  ],
+  "episode_rewards": [
+    14.0,
+    17.5,
+    17.5,
+    13.5,
+    17.5,
+    14.0
+  ],
+  "summary": {
+    "total_states": 3,
+    "total_updates": 5,
+    "average_reward": 15.666666666666666,
+    "exploration_rate": 0.0,
+    "q_table_size": 8
+  }
+}
